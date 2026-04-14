@@ -31,7 +31,7 @@ public class CategoryResource {
 	//Lista somente uma categoria. Neste caso ira listar somente a categoria 1 por estar hardcode! 
 	@GetMapping(value = "/{id}")
 	public ResponseEntity<Category> findById(@PathVariable Long id){
-		Category cat = categoryRepository.findById(id);
+		Category cat = categoryRepository.findById(id).get();
 		return ResponseEntity.ok().body(cat);
 	}
 	
