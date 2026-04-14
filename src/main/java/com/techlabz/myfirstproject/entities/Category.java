@@ -1,6 +1,8 @@
 package com.techlabz.myfirstproject.entities;
 
 import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 
 public class Category implements Serializable {
@@ -9,6 +11,7 @@ public class Category implements Serializable {
 	private Long id;
 	private String name;
 	
+	private List<Product> products = new ArrayList<>();
 
 	public Category() {}
 
@@ -43,6 +46,12 @@ public class Category implements Serializable {
 	@Override
 	public int hashCode() {
 		return Objects.hash(id);
+	}
+
+	
+	
+	public List<Product> getProducts() {
+		return products;
 	}
 
 
