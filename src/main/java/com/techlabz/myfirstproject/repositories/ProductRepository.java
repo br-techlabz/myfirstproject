@@ -5,8 +5,11 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import org.springframework.stereotype.Component;
+
 import com.techlabz.myfirstproject.entities.Product;
 
+@Component
 public class ProductRepository {
 	
 	private Map<Long, Product> map = new HashMap<>();
